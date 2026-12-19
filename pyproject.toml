@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vrp-lab"
+version = "0.1.0"
+description = "Capacitated Vehicle Routing Problem (CVRP) heuristic toolkit: nearest-neighbor, Clarke-Wright savings, sweep, 2-opt/relocate local search and an exact solver for small instances."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ruizhao Zheng" }]
+keywords = ["vrp", "cvrp", "vehicle-routing", "heuristics", "optimization", "clarke-wright"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.scripts]
+vrp-lab = "vrp_lab.cli:main"
+
+[tool.setuptools]
+packages = ["vrp_lab"]
